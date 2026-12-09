@@ -1,0 +1,18 @@
+# media and renders
+*.mp4
+*.mov
+*.mkv
+*.wav
+*.flac
+*.m4a
+*.png
+*.jpg
+# per-project data (transcripts, notes, reviews) stays with the project
+*_notes.csv
+*_review.json
+*.words.json
+*_clips.csv
+*.edits.json
+*.filter.txt
+__pycache__/
+.DS_Store

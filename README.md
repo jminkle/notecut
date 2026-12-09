@@ -7,8 +7,19 @@ words, quoting the transcript: `"Cool. So we had a demo conversation and [] you 
 The scripts turn the notes into precise edits on word boundaries and render a new version. Then you review
 every edit in a second browser page (approve, reject, comment) and the next version is built from your verdicts.
 
-It grew out of editing a 50-minute recording of three conversations with an AI character (Nora) plus the
-screen-recorded footage around them. That project is included as a worked example (`examples/nora-interview/`).
+## Where this came from
+
+These tools and methods were developed with Claude Code over the course of editing three very different styles
+of video. Two of them:
+
+- https://www.youtube.com/watch?v=BT2oikkM-oY
+- https://www.youtube.com/watch?v=NDxroyhE4FI
+
+Getting things right took a lot of iterations. Open this repo in Claude Code (or a similar coding agent) to get a
+head start on editing your own videos: it can read the docs and scripts and adapt them to your recordings.
+
+One of the projects, a 50-minute recording of three conversations with an AI character (Nora) plus the
+screen-recorded footage around them, is included as a worked example (`examples/nora-interview/`).
 
 ## What's in it
 
